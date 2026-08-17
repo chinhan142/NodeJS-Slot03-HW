@@ -1,0 +1,12 @@
+{
+  "name": "bai-06",
+  "version": "1.0.0",
+  "description": "Bài 6 - Xây dựng API theo kiến trúc MVC",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

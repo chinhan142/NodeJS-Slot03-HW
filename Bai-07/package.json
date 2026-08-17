@@ -1,0 +1,13 @@
+{
+  "name": "bai-07",
+  "version": "1.0.0",
+  "description": "Bài 7 - Upload file với Multer kèm validate",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

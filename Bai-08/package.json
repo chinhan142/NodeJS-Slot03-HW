@@ -1,0 +1,12 @@
+{
+  "name": "bai-08",
+  "version": "1.0.0",
+  "description": "Bài 8 - Global Error Handling với Custom Error Class",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

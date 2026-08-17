@@ -1,0 +1,13 @@
+{
+  "name": "bai-10",
+  "version": "1.0.0",
+  "description": "Bài 10 - Hệ thống blog nhiều vai trò: Route -> Controller -> Model -> Middleware bảo vệ theo role",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}
